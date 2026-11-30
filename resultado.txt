@@ -1,6 +1,16 @@
 Resumo CADIFA
-Executado em: 27/11/2026 09:00:24
+
+Executado em: 30/11/2026 09:00:29
 
 Novas: 0
-Revisadas: 0
+Revisadas: 2
 Removidas: 0
+
+
+=== REVISADAS ===
+Granules India Limited | paracetamol | 25351028520202594 | Anterior: 001
+Atual: 001.1
+
+Livzon Group Fuzhou Fuxing Pharmaceutical Co., Ltd. | tobramicina | 25351503108202214 | Anterior: 003 MICRONIZADO CCS1; 003 MICRONIZADO CCS2; 003 NÃO MICRONIZADO CCS1; 003 NÃO MICRONIZADO CCS2
+Atual: 003.1 MICRONIZADO CCS1; 003.1 MICRONIZADO CCS2; 003.1 NÃO MICRONIZADO CCS1; 003.1 NÃO MICRONIZADO CCS2
+
