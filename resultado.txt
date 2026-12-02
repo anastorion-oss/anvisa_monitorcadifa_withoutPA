@@ -1,23 +1,19 @@
 Resumo CADIFA
 
-Executado em: 01/12/2026 09:00:27
+Executado em: 02/12/2026 09:00:19
 
-Novas: 6
-Revisadas: 2
+Novas: 0
+Revisadas: 3
 Removidas: 0
 
-=== NOVAS ===
-Aurisco Pharmaceutical Co.,Ltd. | pregabalina | 25351166609202396
-Alivus Life Sciences Limited | olmesartana medoxomila | 25351095545202501
-Hetero Drugs Limited | cloridrato de donepezila monoidratado | 25351803303202322
-Divi'S Laboratories Limited | levetiracetam | 25351416842202325
-Zydus Lifesciences Limited | besilato de anlodipino | 25351219982202519
-Beaufour Ipsen Farmacêutica Ltda | tovorafenibe | 25351119879202570
 
 === REVISADAS ===
-Dr Reddys Farmacêutica Do Brasil Ltda | empagliflozina | 25351170349202353 | Anterior: 001
+Synthimed Labs Private Limited | nitazoxanida | 25351645270202217 | Anterior: 001
 Atual: 001.1
 
-Zhejiang Charioteer Pharmaceutical Co., Ltd. | aciclovir | 25351308050202116 | Anterior: 002.1
-Atual: 003
+Msn Organics Private Limited | cloridrato de atomoxetina | 25351138602202546 | Anterior: 001
+Atual: 001.1
+
+Hubei Biocause Heilen Pharmaceutical Co., Ltd | fosfato de fludarabina | 25351113275202510 | Anterior: 001
+Atual: 001.1
 
