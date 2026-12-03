@@ -1,19 +1,6 @@
 Resumo CADIFA
-
-Executado em: 02/12/2026 09:00:19
+Executado em: 03/12/2026 09:00:18
 
 Novas: 0
-Revisadas: 3
+Revisadas: 0
 Removidas: 0
-
-
-=== REVISADAS ===
-Synthimed Labs Private Limited | nitazoxanida | 25351645270202217 | Anterior: 001
-Atual: 001.1
-
-Msn Organics Private Limited | cloridrato de atomoxetina | 25351138602202546 | Anterior: 001
-Atual: 001.1
-
-Hubei Biocause Heilen Pharmaceutical Co., Ltd | fosfato de fludarabina | 25351113275202510 | Anterior: 001
-Atual: 001.1
-
