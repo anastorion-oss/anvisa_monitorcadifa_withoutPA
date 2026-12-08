@@ -1,13 +1,28 @@
 Resumo CADIFA
 
-Executado em: 07/12/2026 09:00:25
+Executado em: 08/12/2026 09:00:19
 
-Novas: 0
+Novas: 731
 Revisadas: 0
-Removidas: 716
+Removidas: 0
 
-
-=== REMOVIDAS ===
+=== NOVAS ===
+Teva Farmacêutica Ltda. | acetato de fluormetolona | 25351831432202319
+Nuray Chemicals Private Limited | parecoxibe sódico | 25351630295202399
+Procos S.P.A. | cloridrato de lurasidona | 25351273425202381
+Wuhan Rs Pharmaceuticals Co., Ltd | tigeciclina | 25351405816202452
+Usv Private Limited | cloridrato de naratriptana | 25351425751202381
+Msn Laboratories Private Limited | cloridrato de palonosetrona | 25351436266202413
+Vasudha Pharma Chem Limited | cloridrato de fexofenadina | 25351362384202305
+Zhejiang Jiangbei Pharmaceutical Co., Ltd. | levetiracetam | 25351386523202388
+Synthon Bv | cloridrato de bendamustina monoidratada | 25351501550202214
+Vasudha Pharma Chem Limited | cloridrato de fexofenadina | 25351493929202316
+Zhejiang Huahai Pharmaceutical Co., Ltd. | perindopril arginina | 25351198222202561
+Shodhana Laboratories Private Limited | cloridrato de duloxetina | 25351062012202373
+Cipla Limited | bromidrato de vortioxetina | 25351041094202584
+Ctx Lifesciences Pvt. Ltd. | pregabalina | 25351542129202336
+Dipharma As | miglustate | 25351094443202561
+Scinopharm Taiwan, Ltd. | azacitidina | 25351587761202317
 Aurisco Pharmaceutical Co.,Ltd. | pregabalina | 25351166609202396
 Alivus Life Sciences Limited | olmesartana medoxomila | 25351095545202501
 Hetero Drugs Limited | cloridrato de donepezila monoidratado | 25351803303202322
@@ -42,7 +57,6 @@ Produtos Roche Químicos E Farmacêuticos S.A. | risdiplam | 25351020492202567
 Wanbury Limited | cloridrato de metformina | 25351377903202411
 Harman Finochem Limited | linagliptina | 25351191315202301
 Aurobindo Pharma Produtos Farmacêuticos Ltda | hemifumarato de bisoprolol | 25351444817202251
-Nuray Chemicals Private Limited | parecoxibe sódico | 25351630295202399
 Shanghai Pharma Group Changzhou Kony Pharmaceutical Co., Ltd. | cloridrato de valganciclovir | 25351830462202308
 Ajinomoto Co., Inc. | levodopa | 25351227633202490
 Globe Quimica Ltda. | cloridrato de midazolam | 25351079731202595
