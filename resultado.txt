@@ -1,30 +1,13 @@
 Resumo CADIFA
 
-Executado em: 21/12/2026 09:00:26
+Executado em: 22/12/2026 09:00:32
 
-Novas: 16
+Novas: 0
 Revisadas: 1
 Removidas: 0
 
-=== NOVAS ===
-Società Italiana Medicinali Scandicci Srl | cetoprofeno | 25351059604202570
-Umicore Argentina S.A. | trióxido de arsênio | 25351203337202584
-Nantong Jinghua Pharmaceutical Co., Ltd | tenoxicam | 25351849234202301
-Zhejiang Guobang Pharmaceutical Co., Ltd | succinato de solifenacina | 25351703497202367
-Zydus Lifesciences Limited | mesalazina | 25351341594202351
-Glaxosmithkline Brasil Ltda | dolutegravir sódico | 25351157425202505
-Laboratorios Servier Do Brasil Ltda | perindopril arginina | 25351051787202666
-Laboratorios Servier Do Brasil Ltda | gliclazida | 25351038996202533
-Arene Life Sciences Private Limited | besilato de levanlodipino hemipentaidratado | 25351298217202476
-Globe Quimica Ltda. | carbonato de lítio | 25351417847202375
-Laboratorios Servier Do Brasil Ltda | indapamida | 25351045669202538
-Kumar Organic Products Limited | minoxidil | 25351657613202288
-Global Calcium Private Limited | dobesilato de cálcio | 25351081648202667
-Dr Reddys Farmacêutica Do Brasil Ltda | naproxeno sódico | 25351430316202459
-Sun Pharmaceutical Industries Limited | dasatinibe | 25351402135202351
-Sun Pharmaceutical Industries Limited | atorvastatina cálcica tri-hidratada | 25351437800202417
 
 === REVISADAS ===
-Hubei Haosun Pharmaceutical Co., Ltd. | amissulprida | 25351058955202563 | Anterior: 001
-Atual: 002
+Laboratorios Servier Do Brasil Ltda | indapamida | 25351045669202538 | Anterior: 001
+Atual: 001.1
 
